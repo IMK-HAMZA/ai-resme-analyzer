@@ -1,5 +1,5 @@
-import ScoreGauge from "~/components/ScoreGauge";
-import ScoreBadge from "~/components/ScoreBadge";
+import ScoreGauge from "~/Components/ScoreGauge";
+import ScoreBadge from "~/Components/ScoreBadge";
 
 const Category = ({ title, score }: { title: string, score: number }) => {
     const textColor = score > 70 ? 'text-green-600'

@@ -59,4 +59,6 @@ interface Feedback {
       explanation: string;
     }[];
   };
+    /** ✅ Add this line **/
+  summary?: string;
 }
