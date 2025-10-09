@@ -4,7 +4,6 @@ import {Link, useNavigate} from "react-router";
 import {useEffect, useState} from "react";
 import Navbar from "~/Components/Navbar";
 import ResumeCard from "~/Components/ResumeCard";
-
 export function meta({}: Route.MetaArgs) {
   return [
     { title: "AI Resume Analyzer" },
@@ -13,6 +12,8 @@ export function meta({}: Route.MetaArgs) {
 }
 
 export default function Home() {
+
+
   const { auth, kv } = usePuterStore();
   const navigate = useNavigate();
   const [resumes, setResumes] = useState<Resume[]>([]);
@@ -41,8 +42,7 @@ export default function Home() {
 
   return <main className="bg-[url('/images/bg-main.svg')] bg-cover">
     <Navbar/>
-
-
+   
 {/* logout button start */}
 
 <div className="absolute top-6 right-6">
