@@ -150,3 +150,52 @@ form {
     opacity: 1;
   }
 }
+/* === MODERN TEMPLATE === */
+.modern-resume h1, .modern-resume h2, .modern-resume h3 {
+  color: #2563eb;
+  font-weight: 700;
+  border-bottom: 2px solid #2563eb;
+  padding-bottom: 4px;
+  margin-bottom: 10px;
+}
+
+.modern-resume ul li::marker {
+  color: #2563eb;
+}
+
+/* === CLASSIC TEMPLATE === */
+.classic-resume {
+  font-family: "Times New Roman", serif;
+  color: #111;
+  background-color: #fafafa;
+}
+
+.classic-resume h1, .classic-resume h2, .classic-resume h3 {
+  color: #000;
+  border-bottom: 1px solid #333;
+}
+
+.classic-resume ul {
+  list-style-type: square;
+}
+
+/* === MINIMALIST TEMPLATE === */
+.minimalist-resume {
+  font-family: "Inter", sans-serif;
+  color: #222;
+  line-height: 1.6;
+  background-color: #fff;
+}
+
+.minimalist-resume h1, .minimalist-resume h2 {
+  font-weight: 600;
+  margin-bottom: 6px;
+}
+
+.minimalist-resume ul {
+  padding-left: 20px;
+}
+
+.minimalist-resume li {
+  margin-bottom: 4px;
+}

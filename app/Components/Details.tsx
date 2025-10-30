@@ -5,7 +5,6 @@ import {
   AccordionHeader,
   AccordionItem,
 } from "./Accordion";
-
 const ScoreBadge = ({ score }: { score: number }) => {
   return (
       <div

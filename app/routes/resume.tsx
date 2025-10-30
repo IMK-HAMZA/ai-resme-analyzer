@@ -106,6 +106,12 @@ const Resume = () => {
 
         <section className="feedback-section">
           <h2 className="text-4xl !text-black font-bold">Resume Review</h2>
+             <Link to="/make-resume" className="back-button">
+          <img src="/icons/back.svg" alt="logo" className="w-2.5 h-2.5" />
+          <span className="btn btn-primary text-gray-800 text-sm font-semibold">
+            Make Resume
+          </span>
+        </Link>
           {feedback ? (
             <div className="flex flex-col gap-8 animate-in fade-in duration-1000">
               <Summary feedback={feedback} />

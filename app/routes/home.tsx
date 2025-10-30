@@ -1,6 +1,6 @@
 import type { Route } from "./+types/home";
 import {usePuterStore} from "~/lib/puter";
-import {Link, useNavigate} from "react-router";
+import {Link, useNavigate} from "react-router-dom";
 import {useEffect, useState} from "react";
 import Navbar from "~/Components/Navbar";
 import ResumeCard from "~/Components/ResumeCard";
@@ -43,30 +43,7 @@ export default function Home() {
   return <main className="bg-[url('/images/bg-main.svg')] bg-cover">
     <Navbar/>
    
-{/* logout button start */}
 
-<div className="absolute top-6 right-6">
-  <button
-    onClick={auth.signOut}
-    className="flex items-center gap-2 bg-gradient-to-r from-red-500 to-pink-500 text-white font-semibold px-5 py-2 rounded-full shadow-lg hover:shadow-2xl hover:scale-105 transition-transform duration-300"
-  >
-    <svg
-      xmlns="http://www.w3.org/2000/svg"
-      className="w-5 h-5"
-      fill="none"
-      viewBox="0 0 24 24"
-      stroke="currentColor"
-    >
-      <path
-        strokeLinecap="round"
-        strokeLinejoin="round"
-        strokeWidth="2"
-        d="M17 16l4-4m0 0l-4-4m4 4H7m6 4v1a2 2 0 002 2h3a2 2 0 002-2v-1m-7-4V5a2 2 0 00-2-2H7a2 2 0 00-2 2v1"
-      />
-    </svg>
-    <span>Logout</span>
-  </button>
-</div>
 
 {/* logout button end */}
 
@@ -101,6 +78,7 @@ export default function Home() {
             <Link to="/upload" className="primary-button w-fit text-xl font-semibold">
               Upload Resume
             </Link>
+            
           </div>
       )}
     </section>

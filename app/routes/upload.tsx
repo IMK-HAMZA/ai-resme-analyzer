@@ -8,6 +8,7 @@ import {generateUUID} from "~/lib/utils";
 import {prepareInstructions} from "../../Constant/index";
 
 const Upload = () => {
+    
     const { auth, isLoading, fs, ai, kv } = usePuterStore();
     const navigate = useNavigate();
     const [isProcessing, setIsProcessing] = useState(false);
@@ -80,7 +81,31 @@ const Upload = () => {
 
     return (
         <main className="bg-[url('/images/bg-main.svg')] bg-cover">
-            <Navbar />
+            {/* <Navbar /> */}
+
+   <button
+      onClick={() => navigate("/")}
+      className="flex items-center gap-2 bg-gradient-to-r from-blue-500 to-indigo-600 text-white font-semibold px-5 py-2 rounded-full shadow-lg hover:shadow-2xl hover:scale-105 transition-transform duration-300"
+    >
+      <svg
+        xmlns="http://www.w3.org/2000/svg"
+        className="w-5 h-5"
+        fill="none"
+        viewBox="0 0 24 24"
+        stroke="currentColor"
+      >
+        <path
+          strokeLinecap="round"
+          strokeLinejoin="round"
+          strokeWidth={2}
+          d="M15 19l-7-7 7-7"
+        />
+      </svg>
+      <span>Back to Home</span>
+    </button>
+
+
+
 
             <section className="main-section">
                 <div className="page-heading py-16">
